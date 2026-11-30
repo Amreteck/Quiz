@@ -1,0 +1,2 @@
+# Local-only dev server config (machine-specific paths)
+.claude/launch.json
